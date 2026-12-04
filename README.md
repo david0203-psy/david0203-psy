@@ -26,7 +26,7 @@
 
 ### Editorial Roles
 
-- Associate Editor, *BMC Psychiatry* (2019–)
+- Editorial Board Member, *BMC Psychiatry* (2019–)
 - Editorial Board Member, *Journal of the Korean Medical Association* (2018–)
 - Guest Editor, *Journal of Health, Population and Nutrition* — collection "Life Course Mental Health and Behavioral Health Promotion" (2026)
 
