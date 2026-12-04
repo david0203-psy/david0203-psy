@@ -1,7 +1,7 @@
 # Chul-Hyun Cho, M.D., Ph.D.
 
 **Psychiatrist · Professor, Korea University College of Medicine**<br>
-Digital Psychiatry Lab · Seoul, Korea
+[Digital Convergence & Social Psychiatry Lab (DCSP Lab)](https://david0203-psy.github.io/lab/) · Seoul, Korea
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1663--9680-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-1663-9680)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=TNBe34oAAAAJ)
@@ -60,4 +60,6 @@ Digital Psychiatry Lab · Seoul, Korea
 - Minister's Commendation for Merit in Health Medical Technology, Ministry of Health and Welfare (2019)
 - Samuel Gershon Junior Investigator Award, International Society for Bipolar Disorders (2018)
 
-<!-- Lab website: on hold (to be decided) -->
+---
+
+[Homepage](https://david0203-psy.github.io) · [DCSP Lab](https://david0203-psy.github.io/lab/) · [CV](https://david0203-psy.github.io/cv/) · [Publications](https://david0203-psy.github.io/publications/)
