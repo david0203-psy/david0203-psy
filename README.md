@@ -1,7 +1,7 @@
 # Chul-Hyun Cho, M.D., Ph.D.
 
 **Psychiatrist · Professor, Korea University College of Medicine**<br>
-[Digital Convergence & Social Psychiatry Lab (DCSP Lab)](https://david0203-psy.github.io/lab/) · Seoul, Korea
+[Digital Convergence & Social Psychiatry Lab (DCSP Lab)](https://david0203-psy.github.io/dcsp-lab/) · Seoul, Korea
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1663--9680-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-1663-9680)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=TNBe34oAAAAJ)
@@ -13,7 +13,7 @@
 
 - Professor, Department of Psychiatry, Korea University College of Medicine & Korea University Anam Hospital
 - Professor, Department of Biomedical Informatics and Medical Education, Korea University College of Medicine
-- Director, Smart Healthcare Research Center, Korea University Anam Hospital (2024–)
+- Director, Smart Healthcare Research Group, Korea University Anam Hospital (2024–)
 
 ### Research Interests
 
@@ -62,4 +62,4 @@
 
 ---
 
-[Homepage](https://david0203-psy.github.io) · [DCSP Lab](https://david0203-psy.github.io/lab/) · [CV](https://david0203-psy.github.io/cv/) · [Publications](https://david0203-psy.github.io/publications/)
+[Homepage](https://david0203-psy.github.io) · [DCSP Lab](https://david0203-psy.github.io/dcsp-lab/) · [CV](https://david0203-psy.github.io/cv/) · [Publications](https://david0203-psy.github.io/publications/)
