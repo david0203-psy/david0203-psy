@@ -3,6 +3,18 @@
 **Psychiatrist · Professor, Korea University College of Medicine**<br>
 [Digital Convergence & Social Psychiatry Lab (DCSP Lab)](https://david0203-psy.github.io/dcsp-lab/) · Seoul, Korea
 
+<p>
+<a href="https://david0203-psy.github.io/"><img src="assets/nav/home.svg" width="156" alt="Homepage"></a>
+<a href="https://david0203-psy.github.io/publications/"><img src="assets/nav/publications.svg" width="156" alt="Publications"></a>
+<a href="https://david0203-psy.github.io/dcsp-lab/"><img src="assets/nav/lab.svg" width="156" alt="DCSP Lab"></a>
+<a href="https://david0203-psy.github.io/cv/"><img src="assets/nav/cv.svg" width="156" alt="CV"></a>
+<br>
+<a href="https://david0203-psy.github.io/dcsp-lab/#research-at-a-glance"><img src="assets/nav/overview.svg" width="156" alt="Research overview"></a>
+<a href="https://david0203-psy.github.io/dcsp-lab/#members"><img src="assets/nav/members.svg" width="156" alt="Lab members"></a>
+<a href="https://david0203-psy.github.io/assets/pdf/CV_Chul-Hyun_Cho_EN.pdf"><img src="assets/nav/cv-pdf.svg" width="156" alt="CV (PDF)"></a>
+<a href="https://david0203-psy.github.io/ko/"><img src="assets/nav/ko.svg" width="156" alt="한국어 소개"></a>
+</p>
+
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1663--9680-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-1663-9680)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=TNBe34oAAAAJ)
 [![Scopus](https://img.shields.io/badge/Scopus-56602182100-E9711C?logo=elsevier&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=56602182100)
@@ -59,7 +71,3 @@
 - Whanin Young Psychiatrist Award, Korean Neuropsychiatric Association (2020)
 - Minister's Commendation for Merit in Health Medical Technology, Ministry of Health and Welfare (2019)
 - Samuel Gershon Junior Investigator Award, International Society for Bipolar Disorders (2018)
-
----
-
-[Homepage](https://david0203-psy.github.io) · [DCSP Lab](https://david0203-psy.github.io/dcsp-lab/) · [CV](https://david0203-psy.github.io/cv/) · [Publications](https://david0203-psy.github.io/publications/)

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="70" viewBox="0 0 156 70" role="img" aria-label="CV">
+<rect width="156" height="64" rx="9" fill="#1f4e8c"/>
+<g transform="translate(12 20)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6zM14 2.5V7.5h5M9 12h7M9 16h7"/></g>
+<text x="46" y="30" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#fff">CV</text>
+<text x="46" y="48" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif" font-size="11.5" fill="#d5e3f5">English · Korean</text>
+</svg>
