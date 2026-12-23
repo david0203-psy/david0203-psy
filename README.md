@@ -24,7 +24,8 @@
 ### Current Positions
 
 - Professor, Department of Psychiatry, Korea University College of Medicine & Korea University Anam Hospital
-- Professor, Department of Biomedical Informatics and Medical Education, Korea University College of Medicine
+- Professor (joint appointment), Department of Biomedical Informatics, Korea University College of Medicine
+- Professor (joint appointment), Department of Medical Education, Korea University College of Medicine
 - Director, Smart Healthcare Research Group, Korea University Anam Hospital (2024–)
 
 ### Research Interests
